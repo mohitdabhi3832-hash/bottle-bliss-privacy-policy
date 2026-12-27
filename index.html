@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Bottle Bliss, a casual Water Sort Puzzle game for Android.">
+  <meta name="theme-color" content="#3B1D8C">
+  <title>Privacy Policy — Bottle Bliss</title>
+  <style>
+    :root {
+      --bg-page: #F3F5FF;
+      --bg-card: #FFFFFF;
+      --bg-tint: #EEF2FF;
+      --bg-verify: #FFFBEB;
+      --border-verify: #F59E0B;
+      --text-verify: #78350F;
+      --primary-indigo: #1E1B4B;
+      --primary-purple: #6D28D9;
+      --primary-violet: #8B5CF6;
+      --accent-blue: #0284C7;
+      --accent-cyan: #38BDF8;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --border-soft: #E2E8F0;
+      --shadow-card: 0 10px 28px rgba(30, 27, 75, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #EBF0FF 0%, var(--bg-page) 45%, #F7F4FF 100%);
+      color: var(--text-main);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0D1242 0%, #312E81 42%, #6D28D9 82%, #0284C7 100%);
+      color: #FFFFFF;
+      padding: 52px 20px 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px;
+      height: 68px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 2px solid rgba(186, 230, 253, 0.55);
+      margin-bottom: 18px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .brand-bottle {
+      width: 28px;
+      height: 44px;
+      border: 2.5px solid #BAE6FD;
+      border-radius: 6px 6px 11px 11px;
+      background: linear-gradient(180deg, transparent 0%, transparent 26%, #38BDF8 26%, #38BDF8 50%, #FACC15 50%, #FACC15 74%, #F43F5E 74%, #F43F5E 100%);
+      position: relative;
+    }
+
+    .brand-bottle::before {
+      content: "";
+      position: absolute;
+      top: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 18px;
+      height: 5px;
+      border-radius: 4px;
+      background: #E0F2FE;
+      border: 2px solid #BAE6FD;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 620px;
+      margin: 0 auto 18px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .meta-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.32);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: -34px auto 48px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+
+    .toc-card h2 {
+      font-size: 1.15rem;
+      color: var(--primary-indigo);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--bg-tint);
+    }
+
+    .toc-grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 8px 16px;
+    }
+
+    .toc-grid a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      color: var(--primary-indigo);
+      text-decoration: none;
+      font-size: 0.93rem;
+      font-weight: 500;
+      background: var(--bg-tint);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .toc-grid a:hover,
+    .toc-grid a:focus {
+      background: var(--primary-purple);
+      color: #FFFFFF;
+    }
+
+    .toc-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: var(--primary-purple);
+      font-size: 0.76rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .policy-section {
+      scroll-margin-top: 20px;
+    }
+
+    .policy-section h2 {
+      font-size: 1.38rem;
+      color: var(--primary-indigo);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 8px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--primary-purple), var(--accent-blue));
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .policy-section h3 {
+      font-size: 1.05rem;
+      color: var(--primary-purple);
+      margin: 18px 0 8px;
+    }
+
+    .policy-section p {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 8px 0 14px 20px;
+      color: var(--text-muted);
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    .policy-section strong {
+      color: var(--text-main);
+    }
+
+    .policy-section a {
+      color: var(--accent-blue);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    .policy-section a:hover {
+      color: var(--primary-purple);
+    }
+
+    .verify-box {
+      background: var(--bg-verify);
+      border-left: 4px solid var(--border-verify);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: var(--text-verify);
+      font-size: 0.94rem;
+    }
+
+    .verify-box strong {
+      color: #92400E;
+    }
+
+    .info-box {
+      background: var(--bg-tint);
+      border-left: 4px solid var(--accent-blue);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: var(--primary-indigo);
+      font-size: 0.94rem;
+    }
+
+    .service-table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: linear-gradient(90deg, #312E81, #5B21B6);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border-soft);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background: #F8FAFC;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: var(--bg-tint);
+      border: 1px solid #C7D2FE;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary-purple);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--primary-indigo);
+      word-break: break-word;
+    }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary-purple);
+      text-decoration: none;
+    }
+
+    .back-top:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 18px 42px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 40px 16px 54px;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      .policy-section h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-mark" aria-hidden="true">
+        <div class="brand-bottle"></div>
+      </div>
+      <div>
+        <span class="hero-badge">Bottle Bliss &bull; Android Game</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p>Transparency about how Bottle Bliss handles local game progress, advertising, and backend services on Android.</p>
+      <div class="meta-row">
+        <span class="meta-pill"><strong>App:</strong> Bottle Bliss (Water Sort Puzzle)</span>
+        <span class="meta-pill"><strong>Platform:</strong> Android</span>
+        <span class="meta-pill"><strong>Last Updated:</strong> December 27, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="verify-box">
+        <strong>Developer Verification Notice:</strong> Before publishing this page and completing your Google Play Data Safety form, replace every placeholder in square brackets (such as <strong>[Your Developer Name]</strong>, <strong>[Your Email Address]</strong>, and <strong>[VERIFY: ...]</strong>) and ensure every statement accurately matches the SDKs, permissions, and configurations included in your final release APK/AAB.
+      </div>
+    </section>
+
+    <nav class="card toc-card" aria-label="Table of Contents">
+      <h2>Table of Contents</h2>
+      <ul class="toc-grid">
+        <li><a href="#introduction"><span class="toc-num">1</span>Introduction</a></li>
+        <li><a href="#information-we-collect"><span class="toc-num">2</span>Information We Collect</a></li>
+        <li><a href="#information-collected-automatically"><span class="toc-num">3</span>Information Collected Automatically</a></li>
+        <li><a href="#advertising-and-admob"><span class="toc-num">4</span>Advertising &amp; Google AdMob</a></li>
+        <li><a href="#third-party-services"><span class="toc-num">5</span>Third-Party Services</a></li>
+        <li><a href="#firebase-services"><span class="toc-num">6</span>Firebase Services</a></li>
+        <li><a href="#how-we-use-information"><span class="toc-num">7</span>How We Use Information</a></li>
+        <li><a href="#data-sharing"><span class="toc-num">8</span>Data Sharing</a></li>
+        <li><a href="#data-security"><span class="toc-num">9</span>Data Security</a></li>
+        <li><a href="#data-retention-and-deletion"><span class="toc-num">10</span>Data Retention &amp; Deletion</a></li>
+        <li><a href="#childrens-privacy"><span class="toc-num">11</span>Children&rsquo;s Privacy</a></li>
+        <li><a href="#user-privacy-rights"><span class="toc-num">12</span>User Privacy Rights</a></li>
+        <li><a href="#changes-to-this-policy"><span class="toc-num">13</span>Changes to This Policy</a></li>
+        <li><a href="#contact-information"><span class="toc-num">14</span>Contact Information</a></li>
+      </ul>
+    </nav>
+
+    <section class="card policy-section" id="introduction">
+      <h2><span class="sec-badge">1</span>Introduction</h2>
+      <p>Welcome to <strong>Bottle Bliss</strong>, a casual Water Sort Puzzle game for Android developed and operated by <strong>[Your Developer Name]</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;). This Privacy Policy explains how information may be collected, stored, used, and shared when you download, install, or play Bottle Bliss.</p>
+      <p>By using Bottle Bliss, you agree to the practices described in this Privacy Policy. If you do not agree with this policy, please discontinue use of the app and uninstall it from your device.</p>
+      <p>This policy is intended to meet transparency requirements for Google Play Store distribution. Where your specific release configuration may add or omit SDKs (such as Google AdMob or Firebase modules), those items are clearly marked for developer verification.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="information-we-collect">
+      <h2><span class="sec-badge">2</span>Information We Collect</h2>
+      <h3>A. Information Stored Locally on Your Device</h3>
+      <p>Bottle Bliss is designed so that gameplay progress and preferences are saved locally on your Android device using Android <code>SharedPreferences</code>. This local data includes:</p>
+      <ul>
+        <li>Current level, highest unlocked level, stars earned per level, best moves, and best scores.</li>
+        <li>In-game virtual balances and items (coins, gems, undo count, hint count, daily reward streak/timestamp, selected bottle skin, and selected theme).</li>
+        <li>Game settings (sound effects, music, and vibration preferences).</li>
+      </ul>
+      <div class="info-box">
+        Local gameplay data stays on your device unless Android Auto Backup or a cloud-save feature is enabled in your release build. <strong>[VERIFY: Confirm whether Android <code>allowBackup</code> / cloud sync transmits any backup data for your release.]</strong>
+      </div>
+
+      <h3>B. Information You Voluntarily Provide</h3>
+      <p>When you choose to contact us via the in-app Feedback option or by email, your email app sends us the information you choose to include (such as your email address, message content, and pre-filled app name/version). We do not require you to create a user account to play Bottle Bliss. <strong>[VERIFY: Update this section if you add user accounts, sign-in, or leaderboards.]</strong></p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="information-collected-automatically">
+      <h2><span class="sec-badge">3</span>Information Collected Automatically</h2>
+      <p>The core Bottle Bliss puzzle game itself does not directly request personal identifiers such as your name, contacts, camera, microphone, or precise GPS location. However, when third-party SDKs such as <strong>Google AdMob</strong> and/or <strong>Firebase</strong> are integrated in the published version of the app, those SDKs may automatically collect certain technical and usage information, which can include:</p>
+      <ul>
+        <li><strong>Device information:</strong> Device model, manufacturer, operating system version, screen size, language settings, and app version.</li>
+        <li><strong>Advertising and app identifiers:</strong> Google Advertising ID (AAID) or app instance identifiers (subject to your device settings and consent choices).</li>
+        <li><strong>Network and diagnostic data:</strong> IP address (which may be used to infer general region/country), network connection type, crash logs, stack traces, and performance diagnostics (only if relevant Firebase/crash SDKs are included).</li>
+        <li><strong>Interaction and ad data:</strong> Ad impressions, clicks, rewarded ad completion events, and in-app interaction events (only if AdMob and/or analytics SDKs are active).</li>
+      </ul>
+      <div class="verify-box">
+        <strong>[VERIFY BEFORE PUBLISHING]:</strong> Confirm the exact categories of automatically collected data in your final compiled APK/AAB (including merged manifest permissions such as <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and <code>AD_ID</code>) and mirror them accurately in your Google Play Console Data Safety section.
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="advertising-and-admob">
+      <h2><span class="sec-badge">4</span>Advertising and Google AdMob</h2>
+      <p>If enabled in the published version of Bottle Bliss, we use <strong>Google AdMob</strong> (operated by Google LLC) to display advertisements that help support free access to the game. <strong>[VERIFY: List only the ad formats actually enabled in your release, such as Banner, Interstitial, App Open, or Rewarded Ads.]</strong></p>
+
+      <h3>Personalized and Non-Personalized Ads</h3>
+      <ul>
+        <li><strong>Personalized Ads:</strong> Where permitted by law and your consent choices, Google AdMob and its advertising partners may use your Advertising ID, device signals, general location (derived from IP address), and interaction data to show ads tailored to your interests.</li>
+        <li><strong>Non-Personalized Ads:</strong> If you opt out of personalized advertising, reside in a region requiring consent where consent is not granted, or use an app configured for non-personalized delivery, ads may still be displayed based on contextual information (such as the app content, broad geographic region, and frequency capping) rather than behavioral profiles.</li>
+        <li><strong>Consent Management:</strong> Where required (such as in the EEA, UK, Switzerland, or certain US states), Bottle Bliss will present a consent dialog (for example, via Google&rsquo;s User Messaging Platform) before serving personalized ads. <strong>[VERIFY: Confirm whether Google UMP / consent management is integrated if you distribute in those regions.]</strong></li>
+      </ul>
+
+      <h3>How to Manage Ad Preferences</h3>
+      <p>You can reset or limit ad personalization on Android at any time via <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Settings &rarr; Privacy &rarr; Ads</strong>, depending on your Android version). You can also review Google&rsquo;s advertising controls here:</p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies &amp; Policies</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; Data Disclosures</a></li>
+      </ul>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="third-party-services">
+      <h2><span class="sec-badge">5</span>Third-Party Services</h2>
+      <p>Bottle Bliss may rely on trusted third-party services provided by Google. When you use features powered by these services—or tap links that open external apps such as Google Play Store, Gmail, or your web browser—their own privacy policies apply:</p>
+      <div class="service-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service / Provider</th>
+              <th>Purpose in Bottle Bliss</th>
+              <th>Privacy Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Play Services</strong><br>(Google LLC)</td>
+              <td>Core Android platform services, app distribution, and store listing redirects (&ldquo;Rate Us&rdquo;).</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Google AdMob</strong><br>(Google LLC)</td>
+              <td>Ad serving, measurement, fraud prevention, and rewarded/interstitial/banner ad delivery <em>(if enabled in release build)</em>.</td>
+              <td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Ads Policy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Firebase</strong><br>(Google LLC)</td>
+              <td>Backend, analytics, stability, or configuration services <em>(specify active products in Section 6)</em>.</td>
+              <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a></td>
+            </tr>
+            <tr>
+              <td><strong>[VERIFY: Ad Mediation Partners]</strong></td>
+              <td>If you add AdMob mediation networks in the future, list each partner name and policy link here before publishing.</td>
+              <td>[Add partner policy URL if applicable]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="firebase-services">
+      <h2><span class="sec-badge">6</span>Firebase Services</h2>
+      <p>Bottle Bliss may integrate <strong>Firebase</strong> (a platform provided by Google LLC). Because different builds may enable different Firebase modules, <strong>only the services actually integrated into the published APK/AAB apply</strong>.</p>
+      <div class="verify-box">
+        <strong>[VERIFY &amp; EDIT BEFORE PUBLISHING]:</strong> Do not claim Firebase services you do not use. Keep <strong>only</strong> the Firebase SDKs actually added to your <code>app/build.gradle</code> and delete all others from the list below:
+        <ul>
+          <li><strong>[IF USED] Firebase Analytics:</strong> App usage events, session duration, device properties, and app instance ID.</li>
+          <li><strong>[IF USED] Firebase Crashlytics:</strong> Crash reports, stack traces, installation UUID, and device state at the time of a crash.</li>
+          <li><strong>[IF USED] Firebase Remote Config:</strong> App configuration parameters, app version, language, and country/region signals.</li>
+          <li><strong>[IF USED] Firebase Cloud Messaging (FCM):</strong> Push notification delivery using a device registration token.</li>
+          <li><strong>[IF USED] Cloud Firestore / Realtime Database / Firebase Auth:</strong> Specify the exact user or gameplay records stored remotely.</li>
+          <li><strong>[IF USED] Firebase Performance Monitoring:</strong> App startup time, screen rendering metrics, and network timing.</li>
+        </ul>
+      </div>
+      <p>For general details on how Firebase processes data, please review <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a> and <a href="https://firebase.google.com/terms" target="_blank" rel="noopener noreferrer">Firebase Terms of Service</a>.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="how-we-use-information">
+      <h2><span class="sec-badge">7</span>How We Use Information</h2>
+      <p>Information stored locally or processed through enabled third-party SDKs is used for the following purposes:</p>
+      <ul>
+        <li>To save and restore your puzzle progress, unlocked bottle skins, themes, rewards, and audio/vibration settings on your device.</li>
+        <li>To respond to support or feedback emails that you voluntarily send us.</li>
+        <li>To serve advertisements (where Google AdMob is enabled) and help keep Bottle Bliss free to play.</li>
+        <li>To monitor app stability, diagnose crashes, measure gameplay performance, and improve game balance and user experience (only where relevant Firebase SDKs are enabled).</li>
+        <li>To detect and prevent fraud, abuse, or invalid ad traffic, and to comply with applicable legal obligations.</li>
+      </ul>
+      <p>We do not sell your personal information directly to third parties. <strong>[VERIFY: Check whether personalized advertising in your jurisdiction is classified as &ldquo;sharing&rdquo; or &ldquo;selling&rdquo; under applicable laws such as CCPA/CPRA.]</strong></p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="data-sharing">
+      <h2><span class="sec-badge">8</span>Data Sharing</h2>
+      <p>We do not share your personal information with unrelated third parties except in the following limited circumstances:</p>
+      <ul>
+        <li><strong>Service providers and SDK partners:</strong> Data collected automatically by integrated SDKs (such as Google AdMob and any enabled Firebase services) is processed by Google LLC and, where applicable, authorized ad demand partners in accordance with their privacy policies.</li>
+        <li><strong>Legal requirements:</strong> We may disclose information if required to do so by law, court order, or valid governmental request, or to protect our rights, safety, or property.</li>
+        <li><strong>Business transfers:</strong> If Bottle Bliss is transferred, merged, or acquired, information associated with the app (such as support emails or active backend records, if any) may be transferred as part of that transaction subject to continued privacy protections.</li>
+      </ul>
+      <p>Local game progress stored solely in <code>SharedPreferences</code> on your device is not directly shared by us with third parties.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="data-security">
+      <h2><span class="sec-badge">9</span>Data Security</h2>
+      <p>We take reasonable measures to help protect information associated with Bottle Bliss:</p>
+      <ul>
+        <li>Local game data is stored inside the app&rsquo;s private Android sandbox directory, which restricts access from other standard apps on non-rooted devices.</li>
+        <li>Integrated Google services (AdMob and Firebase, when enabled) transmit data over encrypted connections (HTTPS/TLS).</li>
+        <li>Support emails sent through your email provider are subject to that provider&rsquo;s security practices.</li>
+      </ul>
+      <p>Please note that no method of electronic storage or transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="data-retention-and-deletion">
+      <h2><span class="sec-badge">10</span>Data Retention and Deletion</h2>
+      <h3>Local Game Data</h3>
+      <p>Your local Bottle Bliss progress, scores, unlocked items, and settings remain on your device until you clear the app&rsquo;s storage or uninstall the app. To erase all local data immediately:</p>
+      <ul>
+        <li>Open Android <strong>Settings &rarr; Apps &rarr; Bottle Bliss &rarr; Storage &rarr; Clear Storage / Clear Data</strong>, or simply uninstall Bottle Bliss.</li>
+      </ul>
+
+      <h3>Third-Party SDK &amp; Support Data</h3>
+      <ul>
+        <li><strong>Google AdMob &amp; Firebase:</strong> Data retention for automatically collected technical, advertising, and diagnostic data is governed by Google&rsquo;s retention controls and policies. <strong>[VERIFY: Specify your configured retention window in Firebase Console—e.g., 2 months or 14 months for Analytics, 90 days for Crashlytics—if enabled.]</strong></li>
+        <li><strong>Support Emails:</strong> Emails you send to us are retained only as long as necessary to resolve your inquiry or meet legal requirements. You may request deletion of your email correspondence by contacting us at <strong>[Your Email Address]</strong>.</li>
+      </ul>
+      <p>If your release version introduces user accounts or cloud-saved data, we will provide an in-app and/or web-based account deletion request mechanism in compliance with Google Play&rsquo;s Data Deletion policy. <strong>[VERIFY: Required if accounts are added.]</strong></p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="childrens-privacy">
+      <h2><span class="sec-badge">11</span>Children&rsquo;s Privacy</h2>
+      <p>Bottle Bliss is a general-audience casual puzzle game. We do not knowingly collect personally identifiable information directly from children under the age of 13 (or the minimum applicable age in your jurisdiction, such as under 16 in certain EEA countries) without verifiable parental consent.</p>
+      <div class="verify-box">
+        <strong>[VERIFY TARGET AUDIENCE]:</strong> Confirm the Target Audience &amp; Content settings selected in Google Play Console. If Bottle Bliss targets children or includes children under 13 in its audience, ensure your AdMob and Firebase configurations comply with Google Play&rsquo;s Families Policy (including child-directed treatment tags, restricted ad networks, and disabling personalized ads for children).
+      </div>
+      <p>If you are a parent or guardian and believe that a child has provided us with personal information (for example, by email), please contact us at <strong>[Your Email Address]</strong> so we can promptly review and delete it.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="user-privacy-rights">
+      <h2><span class="sec-badge">12</span>User Privacy Rights</h2>
+      <p>Depending on where you live (including under laws such as the <strong>GDPR</strong> in the EEA/UK, <strong>CCPA/CPRA</strong> in California, or other applicable privacy laws), you may have certain rights regarding your personal information, such as:</p>
+      <ul>
+        <li><strong>Access &amp; Transparency:</strong> Requesting information about what personal data, if any, we hold about you.</li>
+        <li><strong>Correction &amp; Deletion:</strong> Requesting correction or deletion of personal data we directly control (such as support emails).</li>
+        <li><strong>Opt-Out &amp; Consent Withdrawal:</strong> Withdrawing consent or opting out of personalized advertising via your Android advertising settings or in-app consent prompt (where provided).</li>
+        <li><strong>Objection &amp; Portability:</strong> Exercising applicable rights to restrict or object to certain processing activities or receive data you provided directly.</li>
+      </ul>
+      <p>Because Bottle Bliss does not maintain user accounts, we generally cannot identify individual players from third-party SDK identifiers alone. For rights relating to data processed by Google AdMob or Firebase, you can also use Google&rsquo;s privacy tools via <a href="https://myaccount.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Controls</a>. To submit a request to us, email <strong>[Your Email Address]</strong>.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="changes-to-this-policy">
+      <h2><span class="sec-badge">13</span>Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect new game features, changes in third-party SDKs (such as updates to Google AdMob or Firebase services), or legal and Google Play policy requirements.</p>
+      <p>Any updates will be posted on this page with an updated <strong>&ldquo;Last Updated&rdquo;</strong> date at the top. We encourage you to review this Privacy Policy periodically. Continued use of Bottle Bliss after updates are posted indicates your acceptance of the revised policy.</p>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section class="card policy-section" id="contact-information">
+      <h2><span class="sec-badge">14</span>Contact Information</h2>
+      <p>If you have any questions, concerns, or privacy requests regarding Bottle Bliss or this Privacy Policy, please contact us using the details below:</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Game Name</div>
+          <div class="contact-value">Bottle Bliss</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Developer</div>
+          <div class="contact-value">[Your Developer Name]</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Contact Email</div>
+          <div class="contact-value"><a href="mailto:[Your Email Address]">[Your Email Address]</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Platform</div>
+          <div class="contact-value">Android (Google Play Store)</div>
+        </div>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>&copy; 2026 [Your Developer Name]. All rights reserved.</strong></p>
+    <p>Bottle Bliss &bull; Privacy Policy &bull; Last Updated: December 27, 2026</p>
+  </footer>
+</body>
+</html>
